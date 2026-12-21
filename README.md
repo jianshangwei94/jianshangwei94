@@ -11,6 +11,34 @@
   <a href="https://github.com/jianshangwei94?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
+## About Me
+
+### Work
+
+I work at [The Paradance Technology](https://www.theparadance.com/), a Yangon software studio.
+
+### Quark ERP
+
+I contributed to [Quark ERP](https://www.theparadance.com/en/products/quark-erp), an open-source, plugin-based ERP by The Paradance. It is built to bring accounting, inventory, POS, sales, and related business work into one system, so a company can start with the modules it needs and add more later.
+
+The platform uses a modular plugin architecture. Core pieces such as authentication, access control, data models, and module communication are shared, so inventory, finance, customer management, and reporting plugins can run on the same foundation. Businesses can self-host Quark ERP, extend it with plugins, or use a managed cloud plan when they want hosting and support.
+
+For about one year, I worked on that shared core. My work focused on reusable foundations that keep each plugin consistent and easier to maintain. That experience strengthened my understanding of software architecture, modular design, and enterprise systems.
+
+### Personal Assistant
+
+I built [Personal Assistant](https://personal-assistant.bytete.com/), a private app for wallet, travel, gold, contacts, and contracts. When I meet a new friend, I can share my contact easily with a QR code, and they can save it directly to their phone as a VCF file. You can save my contact from my [shareable QR contact card](https://personal-assistant.bytete.com/p/contacts/0ce7174e-5600-41b5-82c1-5cf98c00c7ac).
+
+### Anonymous VPN Provider
+
+After the 2021 military coup in Myanmar, internet access became unstable, and I began teaching myself VPN tunneling, HTTP, and networking. Through that work I learned DNS security, encryption, ad and tracker blocking. I also worked with Xray-based panels such as [3x-ui](https://github.com/MHSanaei/3x-ui) and [Remnawave](https://github.com/remnawave/panel) to manage users, servers, and subscriptions. I run reliable servers on cloud providers such as DigitalOcean, AWS, Hetzner, and others.
+
+I built [Anonymous VPN Provider](https://anonmyous-vpn.bytete.com/), a VPN product site with pricing and downloads, with locations in 🇭🇰 Hong Kong, 🇸🇬 Singapore, 🇹🇭 Thailand, and 🇫🇮 Finland. If you need a private VPN, you can contact me for support at an affordable price.
+
+### Hetzner Docs
+
+I built [Hetzner Docs](https://documentation.bytete.com/), a beginner guide for dedicated Linux servers. It explains day-to-day command usage, including file listings, hardware checks, disk and RAM usage, firewall and ports, plus Rescue, RAID, partitioning, and Ubuntu or Debian setup.
+
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
