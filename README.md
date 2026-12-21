@@ -1,39 +1,59 @@
-![👋 Hi, my name is Jian Shang Wei ](https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif)
+<p data-importer="text" align="left">🔭 I’m currently working on theparadance<br><br>🌱 I’m currently learning typescript, python<br><br>👯 I’m looking to collaborate on Quark ERP<br><br>💬 Ask me about react, expressjs<br><br>📫 How to reach me jianshangwei@bytete.com</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=jianshangwei94&label=Profile%20views&color=0e75b6&style=flat)
+###
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, my name is Jian Shang Wei 
-      </h1>
-    </summary>
-  </ul>
+<br clear="both">
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/snake-output/snake.svg" alt="Snake animation" />
+
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
+
+<p data-importer="text" align="left">## 👋 About Me<br><br>Hi, I'm **Jian Shang Wei**, a software developer with a strong interest in **software engineering, backend development, data structures and algorithms, and artificial intelligence**.<br><br>My programming journey has grown from building practical business software and backend systems into a deeper interest in computer science, algorithms, and AI/ML. I enjoy understanding not only how to make software work, but also **why it works, how it performs, and how it can be designed to scale reliably**.<br><br>
+### 💻 Software Development<br><br>My primary development experience is with **JavaScript and TypeScript**, where I work with object-oriented programming, classes, interfaces, enums, abstractions, asynchronous programming, Node.js, and backend development.<br><br>I particularly enjoy TypeScript because it allows me to combine the flexibility of JavaScript with stronger type safety and better software architecture.<br><br>I have also been developing my skills in **Python**, especially for programming fundamentals, object-oriented programming, type hints, algorithms, automation, and my longer-term transition toward AI and machine learning.<br><br>
+### 🧠 Data Structures & Algorithms<br><br>I am actively strengthening my computer science fundamentals through **Data Structures and Algorithms**.<br><br>My current studies include:<br><br>* Big-O notation and algorithmic complexity<br>* Arrays and linked data structures<br>* Stacks and queues<br>* Recursion<br>* Searching and sorting algorithms<br>* Merge Sort<br>* Algorithm optimization<br>* Object-oriented data structure implementations<br>* Understanding time and space complexity<br><br>Rather than simply memorizing algorithms, I am interested in understanding their underlying concepts, trade-offs, and practical applications.<br><br>
+### ⚙️ Backend & Systems<br><br>I have practical experience working with backend and infrastructure technologies including **Node.js, Docker, Nginx, Linux/Ubuntu, AWS, Cloudflare, DNS, SSL/TLS, and networking technologies**.<br><br>I enjoy working close to the infrastructure layer and understanding how applications communicate across networks, how services are deployed, and how systems can be made more reliable and maintainable.<br><br>I have also worked with technologies such as **Firebase, REST APIs, payment integrations, email infrastructure, DNS configuration, and cloud servers**.<br><br>
+### 🏢 Real-World Software<br><br>My development experience is not limited to tutorials or academic projects. I have worked with **business software and enterprise-oriented systems**, including ERP, CRM, hotel booking, payment integration, and other custom software solutions.<br><br>This experience has helped me understand that good software is more than writing code. It requires understanding business requirements, designing practical workflows, integrating external services, maintaining infrastructure, and creating systems that people can actually use.<br><br>
+### 🤖 Exploring AI & Machine Learning<br><br>One of my current goals is to move deeper into **Artificial Intelligence and Machine Learning**.<br><br>I am building a stronger foundation in Python, mathematics, algorithms, data structures, and computer science before progressing into areas such as:<br><br>* Machine Learning<br>* Deep Learning<br>* Natural Language Processing<br>* Computer Vision<br>* Generative AI<br>* AI-powered applications<br><br>My goal is to combine my existing software engineering experience with AI/ML to build **practical intelligent systems**, rather than focusing only on theoretical models.<br><br>
+### 🚀 What I'm Working Toward<br><br>I am continuously improving my programming skills through personal projects, technical study, experimentation, and real-world development.<br><br>My long-term goal is to become a strong **software engineer with expertise in AI/ML**, capable of designing applications from the backend and infrastructure level through to intelligent models and AI-powered features.<br><br>I believe the best way to learn programming is to **build, break, investigate, and rebuild**. Every project in this GitHub profile represents part of that journey.<br><br>
+### 📚 Currently Learning<br><br>* TypeScript & advanced JavaScript<br>* Python<br>* Data Structures & Algorithms<br>* Software Architecture<br>* Backend Development<br>* Linux & Cloud Infrastructure<br>* Machine Learning<br>* Artificial Intelligence<br><br>
+### 🤝 Open to<br><br>I'm interested in collaborating on **software engineering, backend, open-source, automation, and AI/ML projects**.<br><br>If you're working on something interesting, feel free to connect with me.<br><br>> **Build with curiosity. Learn continuously. Solve real problems.**</p>
+
+###
+
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" alt="jest logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" alt="storybook logo"  />
 </div>
 
-**<h3 align="left">Connect with me:</h3>** 
-<p align="left"><a href="https://github.com/sushilmagare10" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.instagram.com/https://www.instagram.com/jianshangwei/?hl=en" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="jianshangwei@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.facebook.com/jianshangwei" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.youtube.com/@@jianshangwei94" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.linkedin.com/in/jian-shangwei-727026139/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://twitter.com/jianshangwei" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=X&logoColor=white" height="28" style="margin-right: 4px"></a></p>
+###
 
- **<h3 align="left">🚀 Passionate fullstack web developer, creating robust and scalable web applications. Skilled in both front-end and back-end technologies, with a keen eye for user experience and performance optimization.</h3>**
+<div data-importer="stats" align="center">
+  <img src="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/jianshangwei94/jianshangwei94/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
 
-**<h3 align="left">Rapid Fire</h3>**
+###
 
-- 💼 I'm currently working on: **💻 Developing a new e-commerce platform using React and Node.js**
-- 🌱 I'm currently learning: **📚 Typescript and Python**
-- 💬 Ask me about: **💡 JavaScript, React, Node.js, MongoDB, and RESTful APIs**
-- ⚡ Fun fact: **🎢 I once debugged a issue while on a roller coaster!**
-- 📂 Portfolio: **<a href="https://www.theparadance.com/" target="_blank">https://www.theparadance.com/</a>**
-- 📂 Portfolio: **<a href="https://anonmyous-vpn.bytete.com/" target="_blank">https://anonmyous-vpn.bytete.com/</a>**
+<div data-importer="socials" align="left">
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
+  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
+</div>
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=jianshangwei94&show_icons=true&theme=onedark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=jianshangwei94&theme=onedark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jianshangwei94&layout=compact&theme=onedark)
-
- **<h3 align="left">Skills</h3>**
-
-<div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: left;"><img src="https://img.shields.io/badge/JavaScript-F7DF1C?logo=javascript&logoColor=white" height="28" alt="JavaScript" style="margin-right: 4px"> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="28" alt="React" style="margin-right: 4px"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="28" alt="TypeScript" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Node.js-8CC84B?logo=node.js&logoColor=white" height="28" alt="Node.js" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white" height="28" alt="Tailwind CSS" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white" height="28" alt="Prisma" style="margin-right: 4px"> <img src="https://img.shields.io/badge/GSAP-00D084?logo=gsap&logoColor=white" height="28" alt="GSAP" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" height="28" alt="Express" style="margin-right: 4px"> <img src="https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white" height="28" alt="MongoDB" style="margin-right: 4px"> <img src="https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white" height="28" alt="PostgreSQL" style="margin-right: 4px"> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="28" alt="MySQL" style="margin-right: 4px"> <img src="https://img.shields.io/badge/TypeORM-262627?logo=typeorm&logoColor=white" height="28" alt="TypeORM" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Framer_Motion-0085FF?logo=framer&logoColor=white" height="28" alt="Framer Motion" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Three.js-000000?logo=three.js&logoColor=white" height="28" alt="Three.js" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white" height="28" alt="Django" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" height="28" alt="Flask" style="margin-right: 4px"> <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white" height="28" alt="NestJS" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white" height="28" alt="Redis" style="margin-right: 4px"> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" height="28" alt="SQLite" style="margin-right: 4px"> <img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB" height="28" alt="React Native" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Hugging_Face-FF6F91?logo=huggingface&logoColor=white" height="28" alt="Hugging Face" style="margin-right: 4px"> <img src="https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white" height="28" alt="OpenAI" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" height="28" alt="Docker" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" height="28" alt="Kubernetes" style="margin-right: 4px"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white" height="28" alt="GitHub Actions" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azure-devops&logoColor=white" height="28" alt="Azure DevOps" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?logo=visual-studio-code&logoColor=white" height="28" alt="Visual Studio Code" style="margin-right: 4px"> <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?logo=intellij-idea&logoColor=white" height="28" alt="IntelliJ IDEA" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Vim-019733?logo=vim&logoColor=white" height="28" alt="Vim" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" height="28" alt="Figma" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?logo=adobe-photoshop&logoColor=white" height="28" alt="Adobe Photoshop" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?logo=adobe-illustrator&logoColor=white" height="28" alt="Adobe Illustrator" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?logo=adobe-premiere-pro&logoColor=white" height="28" alt="Adobe Premiere Pro" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF?logo=adobe-after-effects&logoColor=white" height="28" alt="Adobe After Effects" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_XD-FF61F6?logo=adobe-xd&logoColor=white" height="28" alt="Adobe XD" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?logo=adobe-lightroom&logoColor=white" height="28" alt="Adobe Lightroom" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Adobe_Audition-FF6F00?logo=adobe-audition&logoColor=white" height="28" alt="Adobe Audition" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=white" height="28" alt="Firebase" style="margin-right: 4px"> <img src="https://img.shields.io/badge/AWS_Amplify-FF9900?logo=aws-amplify&logoColor=white" height="28" alt="AWS Amplify" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" height="28" alt="Supabase" style="margin-right: 4px"></div>
-
- **<h3 align="center">Support Me</h3>**
-
-<p align="center"><a href="https://buymeacoffee.com/jianshangwei" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-fde047?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" height="36" style="margin-right: 4px"></a></p>
+###
