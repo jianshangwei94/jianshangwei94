@@ -1,111 +1,34 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · jianshangwei94</sub></p>
-<h1>jianshangwei</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Building at The Paradance Technology</sub></p>
-<p><a href="https://github.com/jianshangwei94">GitHub</a> &nbsp;·&nbsp; <a href="https://www.theparadance.com">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/59194779?v=4" width="180" alt="jianshangwei GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Shell · TypeScript · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,508 contributions · 185 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,508</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="jianshangwei GitHub proof metrics" />
-</picture>
+<p>
+  <a href="https://www.theparadance.com">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=jianshangwei94&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=jianshangwei94&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&amp;mode=light" alt="jianshangwei94 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&repos=jianshangwei94%2Flearn-typescript&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&repos=jianshangwei94%2Flearn-typescript&v=recruiter-projects-1&mode=dark" width="100%" alt="jianshangwei selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/jianshangwei94/learn-typescript">learn-typescript</a></h3>
-<p>A selected public project.</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/jianshangwei94/learn-typescript">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="jianshangwei technology stack" />
-</picture>
+<p>
+  <a href="https://www.theparadance.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="www.theparadance.com" height="32"></picture></a>
+  <a href="https://github.com/jianshangwei94"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@jianshangwei94" height="32"></picture></a>
+  <a href="https://github.com/jianshangwei94/learn-typescript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=learn-typescript&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=learn-typescript&amp;mode=light" alt="learn-typescript" height="32"></picture></a>
+  <a href="https://github.com/jianshangwei94?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jianshangwei94&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="33%" align="center"><strong>Shell</strong><br /><sub>96% of public code</sub></td>
-<td width="33%" align="center"><strong>TypeScript</strong><br /><sub>4% of public code</sub></td>
-<td width="33%" align="center"><strong>JavaScript</strong><br /><sub>0% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=jianshangwei94&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59194779%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="jianshangwei contribution activity" />
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
 
-<hr />
+<p>
+  <a href="https://github.com/jianshangwei94/learn-typescript"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=0&amp;r=learn-typescript&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=0&amp;r=learn-typescript&amp;mode=light" alt="learn-typescript" width="49%"></picture></a>&nbsp;<a href="https://github.com/jianshangwei94/contact-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=1&amp;r=contact-manager&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=1&amp;r=contact-manager&amp;mode=light" alt="contact-manager" width="49%"></picture></a>
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/jianshangwei94">GitHub</a><br /><a href="https://www.theparadance.com">Website</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/jianshangwei94/my-server.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=2&amp;r=my-server.sh&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=2&amp;r=my-server.sh&amp;mode=light" alt="my-server.sh" width="49%"></picture></a>&nbsp;<a href="https://github.com/jianshangwei94/learn-typescript-with-quan"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=3&amp;r=learn-typescript-with-quan&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jianshangwei94&amp;skin=blueprint-cad&amp;i=3&amp;r=learn-typescript-with-quan&amp;mode=light" alt="learn-typescript-with-quan" width="49%"></picture></a>
+</p>
 
-<p align="center"><sub>jianshangwei · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=jianshangwei94&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/jianshangwei94"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=jianshangwei94&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=jianshangwei94&amp;skin=blueprint-cad&amp;mode=light" alt="jianshangwei94's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
