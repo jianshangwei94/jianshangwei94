@@ -23,6 +23,7 @@
 - 🌱 I'm currently learning: **📚 Typescript and Python**
 - 💬 Ask me about: **💡 JavaScript, React, Node.js, MongoDB, and RESTful APIs**
 - ⚡ Fun fact: **🎢 I once debugged a issue while on a roller coaster!**
+- 📂 Portfolio: **<a href="https://www.theparadance.com/" target="_blank">https://www.theparadance.com/</a>**
 - 📂 Portfolio: **<a href="https://anonmyous-vpn.bytete.com/" target="_blank">https://anonmyous-vpn.bytete.com/</a>**
 
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=jianshangwei94&show_icons=true&theme=onedark)
